@@ -1,6 +1,4 @@
-# Gradle files
-.gradle/
-build/
+/credentials.json
 
 # Local configuration file (sdk path, etc)
 local.properties
@@ -32,3 +30,20 @@ google-services.json
 
 # Android Profiling
 *.hprof
+=======
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+>>>>>>> 6aaef11 (Full Android project with 4 interactive games.)

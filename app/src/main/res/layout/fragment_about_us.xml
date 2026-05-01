@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/frag_bg"
+    tools:context=".ui.aboutUs.AboutUsFragment">
+
+    <ScrollView
+        android:id="@+id/scrollView2"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.5">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:gravity="start|top"
+                android:inputType="textMultiLine"
+                android:text="\nWelcome to Gaming Hub, your new destination for a collection of classic and engaging games, all in one convenient app. Developed with a passion for gaming and a commitment to a seamless user experience, our app is built using the power and versatility of Java within the Android Studio environment.\n\nOur mission is to provide a simple, intuitive, and fun gaming experience for everyone. Whether you have a few minutes to spare or want to challenge your brain, our curated selection of games offers something for every type of player."
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:gravity="start|top"
+                android:inputType="textMultiLine"
+                android:text="\nWhat's Inside?"
+                android:textSize="30sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:gravity="start|top"
+                android:inputType="textMultiLine"
+                android:text="Our Gaming Hub features a fantastic lineup of timeless games that are easy to learn but offer hours of entertainment:\n" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:gravity="start|top"
+                android:inputType="textMultiLine"
+                android:text="• Rock Paper Scissors:"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:gravity="start|top"
+                android:paddingStart="12dp"
+                android:inputType="textMultiLine"
+                android:text="The ultimate decision-making game is now at your fingertips. Challenge the computer in this game of chance and strategy. A play of paper will lose to a play of scissors ('scissors cuts paper'). If both players choose the same shape, the game is a tie. Rock wins over scissors, scissors takes paper, and paper covers rock." />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:gravity="start|top"
+                android:inputType="textMultiLine"
+                android:text="\n• Sudoku Solver: "
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:gravity="start|top"
+                android:paddingStart="12dp"
+                android:inputType="textMultiLine"
+                android:text="For the puzzle enthusiasts, we have included a Sudoku Solver. The goal of Sudoku is to fill a 9x9 grid with numbers so that each row, column, and 3x3 section contain all of the digits between 1 and 9. This logic-based number-placement puzzle is a great way to exercise your brain. Our solver can help you when you're stuck or want to check your solution." />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:gravity="start|top"
+                android:inputType="textMultiLine"
+                android:text="\n• Guess the Number:"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:gravity="start|top"
+                android:paddingStart="12dp"
+                android:inputType="textMultiLine"
+                android:text="A classic game of logic and deduction. The computer will think of a secret number within a set range, and your task is to guess it. With each guess, you'll be told if your number is too high or too low, helping you narrow down the possibilities. It's a simple yet thrilling game that tests your guessing skills." />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:gravity="start|top"
+                android:inputType="textMultiLine"
+                android:text="\n• Tic Tac Toe:"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:gravity="start|top"
+                android:paddingStart="12dp"
+                android:inputType="textMultiLine"
+                android:text="Also known as Noughts and Crosses, this two-player game is a quick and fun challenge. Players take turns marking spaces in a 3x3 grid with X's and O's. The first player to get three of their marks in a row—horizontally, vertically, or diagonally—wins the game. If the grid is filled and no player has won, the game is a draw." />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:fontFamily="@font/inter_tight_light_italic"
+                android:gravity="start|top"
+                android:inputType="textMultiLine"
+                android:text="\n\nWe are dedicated to continuously improving the Gaming Hub and adding new features and games in the future. Thank you for choosing our app, and we hope you have a fantastic time playing.\n" />
+            </LinearLayout>
+        
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

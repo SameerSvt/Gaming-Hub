@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Your App's Theme Colors (examples, adjust as needed) -->
+    <!--<color name="colorPrimary">#3F51B5</color>--> <!-- Example: Indigo -->
+    <color name="colorPrimary">#3f51b5</color>
+    <color name="colorPrimaryVariant">#303F9F</color> <!-- Example: Dark Indigo -->
+    <color name="colorSecondary">#FFC107</color> <!-- Example: Amber -->
+    <color name="colorSecondaryVariant">#FFA000</color> <!-- Example: Dark Amber -->
+    <color name="toolbar_color">#3D3D3D</color>
+
+    <!-- Standard Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- UI Specific Colors (examples) -->
+    <color name="keypad_button_background_color">#F0F0F0</color>
+    <color name="keypad_button_stroke_color">#DDDDDD</color>
+    <color name="keypad_text_color">#4f4c4c</color>
+    <color name="keypad_nav_arrow_tint">#4CAF50</color> <!-- Green for Nav Arrows -->
+    <color name="sudoku_grid_lines_color">#CCCCCC</color>
+    <color name="activity_background_color">#FAFAFA</color>
+    <color name="keypad_container_background">#FFFFFF</color>
+    <color name="light_blue_400">#FF29B6F6</color>
+    <color name="light_blue_600">#FF039BE5</color>
+    <color name="gray_400">#FFBDBDBD</color>
+    <color name="gray_600">#FF757575</color>
+</resources>

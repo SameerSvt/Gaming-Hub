@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home"
+            android:title="@string/menu_home" />
+        <item
+            android:id="@+id/nav_teamMembers"
+            android:icon="@drawable/ic_team_members"
+            android:title="@string/menu_teamMembers" />
+        <item
+            android:id="@+id/nav_aboutUs"
+            android:icon="@drawable/ic_about_us"
+            android:title="@string/menu_aboutUs" />
+        <item
+            android:id="@+id/nav_feedback"
+            android:icon="@drawable/ic_feedback"
+            android:title="@string/menu_feedback" />
+
+    </group>
+</menu>
